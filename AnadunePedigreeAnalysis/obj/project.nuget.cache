@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "dgSpecHash": "32Xox7EVr5wshiVmqGutc/WND0KU6lDMHpxKTFhVMA8EUdvZJt3fReYWo3wGLb0L0/AXlHOqPbMXTzfKKi91eg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\48791\\AnadunePedigreeAnalysis\\AnadunePedigreeAnalysis.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\48791\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\8.0.0\\microsoft.bcl.asyncinterfaces.8.0.0.nupkg.sha512",
+    "C:\\Users\\48791\\.nuget\\packages\\selenium.support\\4.35.0\\selenium.support.4.35.0.nupkg.sha512",
+    "C:\\Users\\48791\\.nuget\\packages\\selenium.webdriver\\4.35.0\\selenium.webdriver.4.35.0.nupkg.sha512",
+    "C:\\Users\\48791\\.nuget\\packages\\selenium.webdriver.chromedriver\\140.0.7339.18500\\selenium.webdriver.chromedriver.140.0.7339.18500.nupkg.sha512",
+    "C:\\Users\\48791\\.nuget\\packages\\system.buffers\\4.5.1\\system.buffers.4.5.1.nupkg.sha512",
+    "C:\\Users\\48791\\.nuget\\packages\\system.memory\\4.5.5\\system.memory.4.5.5.nupkg.sha512",
+    "C:\\Users\\48791\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\6.0.0\\system.runtime.compilerservices.unsafe.6.0.0.nupkg.sha512",
+    "C:\\Users\\48791\\.nuget\\packages\\system.text.encodings.web\\8.0.0\\system.text.encodings.web.8.0.0.nupkg.sha512",
+    "C:\\Users\\48791\\.nuget\\packages\\system.text.json\\8.0.5\\system.text.json.8.0.5.nupkg.sha512",
+    "C:\\Users\\48791\\.nuget\\packages\\system.threading.tasks.extensions\\4.5.4\\system.threading.tasks.extensions.4.5.4.nupkg.sha512"
+  ],
+  "logs": []
+}
